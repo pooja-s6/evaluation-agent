@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+langsmith
+langchain
+langchain-openai
+openai
+sqlalchemy
+psycopg2-binary
+alembic
+python-dotenv
